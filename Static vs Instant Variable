@@ -1,0 +1,28 @@
+class Student {
+    // Instance variable
+    String name;
+
+    // Static variable
+    static int count = 0;
+
+    Student(String n) {
+        name = n;     // instance variable
+        count++;      // static variable
+    }
+
+    void display() {
+        System.out.println("Name: " + name + ", Total Students: " + count);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Student s1 = new Student("Alice");
+        Student s2 = new Student("Bob");
+        Student s3 = new Student("Charlie");
+
+        s1.display();
+        s2.display();
+        s3.display();
+    }
+}
